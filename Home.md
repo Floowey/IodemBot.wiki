@@ -7,5 +7,3 @@ Iodem features standard Bot tools for moderation, but the big thing is the immer
 * A Class System with a unique and unlock system
 * A Battle Mode, where you can face off against a multitude of famous Golden Sun enemies
 * An elaborate Inventory System, with a Shop and Chests
-
-1

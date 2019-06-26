@@ -3,19 +3,23 @@
   `i!element <Element>` 
     - Replace `<Element>` with modifier `Mercury`, `Venus`, `Jupiter`, `Mars`, or `None`.
     - Alters your elemental affinity, changing what classes you can use.
-    - Alternatively, use `i!rndelement` to be randomly assigned an element.
+    - You can use `i!rndelement` to be randomly recommended an element.
 
   `i!class <Class>`
     - Replace `<Class>` with the name of the class.
     - You can only have a class that matches your current element. (i.e. You cannot use Squire as a Jupiter Adept)
+    - Classes with multiple elements can be accessed by any element therein.
 
   `i!status`
     - Bring up the status for your account and view your stats.
     - You can additionally put a name at the end to view others' status. (i.e. `i!status Gray.Nikkinikkim`)
 
   `i!rank`
-    - View your standing on the leaderboard.
-    - Include modifier `Solo`, `Duo`, `Trio`, or `Quad` to see standings in Showdown leaderboards. (i.e. i!rank Duo)
+    - View your standing on the level leaderboard.
+
+  `i!showdown <Type>`
+    - Lets you see your Showdown ranking in solo or groups.
+    - Replace `<Type>` with appropriate numerical modifier. (`Solo`, `Duo`, `Trio`, or `Quad`)
 
   `i!gladiator`
     - Give yourself the Gladiator (Streamer) role on your profile for this server.
@@ -135,7 +139,7 @@
     - Retrieve a random quote from a character.
     - Replace `<Character>` with the name of the character.
 
-  `i!spirte <Character>`
+  `i!sprite <Character>`
     - Retrieve the sprite of a character.
     - Replace `<Character>` with the name of the character.
 

@@ -1,0 +1,58 @@
+Thanks for wanting to help with creating the dungeons
+
+To annoy everyone with the same stuff, I'll try to keep all the necessary information here.
+
+We are trying to get a sort of "story mode" into Iodem. You fight through dungeons and unlock the next ones, while also having a chance to find chests, items, gold, experience and dungeons as well as secret dungeons. Depending on the dungeon, that dungeons stays unlocked and accessible, or is just a "try it once and you will have to find the map again". For example, in order to get a one try chance to fight Mercury Lighthouse, you will need to find the key in Imil.
+
+This is unlock order of the dungeons:
+![blah](https://cdn.discordapp.com/attachments/447135557722832911/595671211204149268/unknown.png)
+
+The dungeons are stored in a serialization format called json. It's just a fancy text file and I suggest you edit it in an editor like Notepad++.
+
+The layout for once dungeon looks like this:
+I will comment the fields with `<Comments>`, but json does _not_ allow commenting!
+In general, please watch out for opening and closing brackets. Square Brackets are used in Lists, Curly Brackets are used in Objects, ie, groups of fields. Every field is followed by a comma. 
+```"Vale": {
+        "Name": "Vale", <the Name should be the same!>
+        "Image": "https://cdn.discordapp.com/attachments/497696510688100352/595583507393150997/unknown.png", <this image will show before the battle has started. I just took some screenshots from maps, whatever fits>
+        "FlavourText": "The calm town of Vale", <This text will show before the battle has started>
+        "IsDefault": true, <Just leave this line away. It's only necessary in Vale and Vault, and in the future for Daila>
+        "Requirement": { <If you want to limit the access to your dungeon, you can do so with either of the following options. You can also just leave the whole "Requirement" section away.>
+            "MinLevel": 30, <Min and Max Level should be obvious>
+            "MaxLevel": 45
+            "Archtype": [ 0 ], <Takes 0 for Warriors or 1 for Mages>
+            "Element": [ 0, 1 ], <Takes 0 for Venus, 1 for Mars, 2 for Jupiter, 3 for Mercury, 4 for no Element>
+            "Class": ["Radiant Miko" ], <Make access limited to specific classes>
+            "ClassSeries": [ "Miko Series" ] <Make access limited to specific Class Series>
+        },        
+        "Matchups": [
+            {
+                "EnemyNames": [ "Vermin 1", "Mad Vermin", "Vermin 1" ], <The enemy names of the matchup. All 505 enemies are in the database, but if you want something special, please let me know. Some enemies have multiple versions (especially enemies in the beginning, but also Djinni), so refer to the enemies file for the proper name>
+                "image": "https://goldensunwiki.net/wiki/Special:FilePath/Mad_Vermin.png", <This is optional. If you leave this image link away, it will show the image of the first enemy in the matchup>
+                "Reward": { <I put in all possible rewards, just leave out what's not necessary. Don't make it OP!>
+                    "xp": 20,
+                    "gold": 7,
+                    "ItemProbability": 20,
+                    "Item": "Short Sword",
+                    "ChestProbability": 10,
+                    "Chest": "Wooden",
+                    "DungeonProbability": 10,
+                    "DungeonUnlock": "Vale Cave",
+                    "SecretDungeonProbability": 2,
+                    "SecretDungeon": "Sol Sanctum"
+                },
+                "FlavourText": "Valeans are training hard to protect their Village and Secrets. As a young adept, you are walking in their Footsteps." <This Text will show before that matchup starts!>
+            }, <more matchups can be added here>
+            {
+                "EnemyNames": [ "Bat 1", "Bat 1", "Bat 1" ],
+                "Reward": {
+                    "ChestProbability": 50,
+                    "Chest": "Wooden"
+                },
+                "FlavourText": "Bats Bats Bats"
+            } 
+        ]
+    },```
+
+If anything of that is not clear, please let me know. Also sorry for such an ugly Wiki page.
+If you want something other than just straight matchups, here are the options we have for some variety

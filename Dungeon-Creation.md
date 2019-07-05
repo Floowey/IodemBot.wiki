@@ -66,7 +66,15 @@ The options we currently have are:
 * Puzzle Battles: There are multiple "enemies" (statues, rocks, walls, doors, ...). You can only physically hit one of them (all are immune to psynergy). To find out which one of them is the right one, you would either need to answer a riddle given in the flavour text (e.g. Altmiller Cave with the Altmiller Cave), need to remember something from the games, or just be lucky guessing (e.g. both the climbing puzzles or the labyrinth both at Gaia Rock). If we want to do something like that, we can make it so that the matchups would get shuffled. It can be expanded to be solved in two turns. Possible "penalties" could be: Instant Death, Poison, Venom, Cursed, HP set to 1 or just some damage. If you want to do something like that in your dungeon, just let me know and we will create the custom enemies!
 * "Rush" or "Horde" Battles. Nothing _too_ out of the ordinary, but just 9 of a certain critter. I would want to have a "Critter Chaos" dungeon, where you literally fight 9 enemies after each other, that you would get a key for in one of these battles.
 
-#What we cannot do
+# What we cannot do
 Unfortunately, since technically everything is bound to battles, there are stuff we cannot do:
-*Multiple events combined for one dungeon: Since I only check for having the "ticket" for a dungeon, I cannot make it so you have to beat _both_ Tret and Mercury Lighthouse to unlock the Temple or Mogall Forest
-*Split paths: Again, since it's only a battle, I can only check for two things. A) Is the battle over and B) Who won. This means, that we cannot have "room explorations", "Yes/No" Questions that decide the next enemy, it's either "You won, here's your reward and the next enemy" or "You lost, please try again". I cannot check *which* enemy you hit and decide something from there.
+* Multiple events combined for one dungeon: Since I only check for having the "ticket" for a dungeon, I cannot make it so you have to beat _both_ Tret and Mercury Lighthouse to unlock the Temple or Mogall Forest
+* Split paths: Again, since it's only a battle, I can only check for two things. A) Is the battle over and B) Who won. This means, that we cannot have "room explorations", "Yes/No" Questions that decide the next enemy, it's either "You won, here's your reward and the next enemy" or "You lost, please try again". I cannot check *which* enemy you hit and decide something from there.
+
+# Some notes/hints
+* Check the wiki for which enemies are in the dungeon. You might as well make "mini bosses" with the "next stage" enemy of that line
+* Use enemies from TLA, that fit the dungeon
+* Rewards can include items found in the dungeon as well as rare item drops from enemies
+* Don't be too lenient, make some dirty matchups. 6 spiders, all about to poison you? Go for it. It should be a challenge.
+* Battle _all_ the Djinn. Even those that would just go with you in the games.
+* Add custom enemies where applicable. Sean, Ouranos and Kaja should be battles on Karagol Sea. Just tell me which ones you want to be added

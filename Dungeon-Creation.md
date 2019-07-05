@@ -1,3 +1,4 @@
+# Let's make Dungeons!
 Thanks for wanting to help with creating the dungeons
 
 To annoy everyone with the same stuff, I'll try to keep all the necessary information here.
@@ -7,6 +8,7 @@ We are trying to get a sort of "story mode" into Iodem. You fight through dungeo
 This is unlock order of the dungeons:
 ![blah](https://cdn.discordapp.com/attachments/447135557722832911/595671211204149268/unknown.png)
 
+# Commented Code Example
 The dungeons are stored in a serialization format called json. It's just a fancy text file and I suggest you edit it in an editor like Notepad++.
 
 The layout for once dungeon looks like this:
@@ -55,8 +57,10 @@ In general, please watch out for opening and closing brackets. Square Brackets a
     },
 ```
 
+# Options:
 If anything of that is not clear, please let me know. Also sorry for such an ugly Wiki page.
 If you want something other than just straight matchups, here are the options we have for some variety.
 The options we currently have are:
 * Endurance battles. Have an undefeatable enemy beat the crap out of you, before they go down from Death Curse after a set amount of turns. For example, a falling boulder might hit you just once
 * Puzzle Battles: There are multiple "enemies" (statues, rocks, walls, doors, ...). You can only physically hit one of them (all are immune to psynergy). To find out which one of them is the right one, you would either need to answer a riddle given in the flavour text (e.g. Altmiller Cave with the Altmiller Cave), need to remember something from the games, or just be lucky guessing (e.g. both the climbing puzzles or the labyrinth both at Gaia Rock). If we want to do something like that, we can make it so that the matchups would get shuffled. It can be expanded to be solved in two turns. Possible "penalties" could be: Instant Death, Poison, Venom, Cursed, HP set to 1 or just some damage. If you want to do something like that in your dungeon, just let me know and we will create the custom enemies!
+* "Rush" or "Horde" Battles. Nothing _too_ out of the ordinary, but just 9 of a certain critter. I would want to have a "Critter Chaos" dungeon, where you literally fight 9 enemies after each other, that you would get a key for in one of these battles.

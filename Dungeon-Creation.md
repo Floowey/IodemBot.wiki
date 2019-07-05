@@ -1,7 +1,7 @@
 # Let's make Dungeons!
-Thanks for wanting to help with creating the dungeons
+Thanks for wanting to help with creating the dungeons. In before, sorry for the ugly wiki page.
 
-To annoy everyone with the same stuff, I'll try to keep all the necessary information here.
+To not annoy everyone with the same stuff, I'll try to keep all the necessary information here.
 
 We are trying to get a sort of "story mode" into Iodem. You fight through dungeons and unlock the next ones, while also having a chance to find chests, items, gold, experience and dungeons as well as secret dungeons. Depending on the dungeon, that dungeons stays unlocked and accessible, or is just a "try it once and you will have to find the map again". For example, in order to get a one try chance to fight Mercury Lighthouse, you will need to find the key in Imil.
 
@@ -57,8 +57,9 @@ In general, please watch out for opening and closing brackets. Square Brackets a
     },
 ```
 
+If anything of that is not clear, please let me know.
 # Options:
-If anything of that is not clear, please let me know. Also sorry for such an ugly Wiki page.
+
 If you want something other than just straight matchups, here are the options we have for some variety.
 The options we currently have are:
 * Endurance battles. Have an undefeatable enemy beat the crap out of you, before they go down from Death Curse after a set amount of turns. For example, a falling boulder might hit you just once

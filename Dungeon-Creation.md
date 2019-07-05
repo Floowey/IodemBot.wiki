@@ -52,7 +52,8 @@ In general, please watch out for opening and closing brackets. Square Brackets a
                 "FlavourText": "Bats Bats Bats"
             } 
         ]
-    },```
+    },
+```
 
 If anything of that is not clear, please let me know. Also sorry for such an ugly Wiki page.
 If you want something other than just straight matchups, here are the options we have for some variety

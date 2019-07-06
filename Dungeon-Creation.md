@@ -38,9 +38,9 @@ In general, please watch out for opening and closing brackets. Square Brackets a
                     "Item": "Short Sword",
                     "ChestProbability": 10,
                     "Chest": "Wooden",
-                    "DungeonProbability": 10,
+                    "DungeonProbability": 10, <The chance as x/100>
                     "DungeonUnlock": "Vale Cave",
-                    "SecretDungeonProbability": 2,
+                    "SecretDungeonProbability": 2, <The chance as x/1000>
                     "SecretDungeon": "Sol Sanctum"
                 },
                 "FlavourText": "Valeans are training hard to protect their Village and Secrets. As a young adept, you are walking in their Footsteps." <This Text will show before that matchup starts!>

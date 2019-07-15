@@ -5,6 +5,8 @@ To not annoy everyone with the same stuff, I'll try to keep all the necessary in
 
 We are trying to get a sort of "story mode" into Iodem. You fight through dungeons and unlock the next ones, while also having a chance to find chests, items, gold, experience and dungeons as well as secret dungeons. Depending on the dungeon, that dungeons stays unlocked and accessible, or is just a "try it once and you will have to find the map again". For example, in order to get a one try chance to fight Mercury Lighthouse, you will need to find the key in Imil.
 
+[Here's a link to a drive document where you can enter your name](https://docs.google.com/spreadsheets/d/1F8-YSwfKmVOeR_PYTK1wlbbg0zNhcAMSJUSgEL5PZ4s/edit?usp=sharing)
+
 This is unlock order of the dungeons:
 ![blah](https://cdn.discordapp.com/attachments/447135557722832911/595671211204149268/unknown.png)
 

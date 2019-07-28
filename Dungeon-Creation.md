@@ -25,16 +25,20 @@ In general, please watch out for opening and closing brackets. Square Brackets a
                     [ < <-- opens a Reward Table>
                         {
                             "Item": "Excalibur",
-                            "Weight": 1
+                            "Weight": 2
                         },
                         {
-                            "Weight": 999 <--- No Reward, so this loot table has a 0.1% chance for Excalibur
+                            "Weight": 998 <--- No Reward, so this loot table has a 0.2% chance for Excalibur
                         }
                     ],
                     [ < <-- second Reward Table, if you want multiple possible rewards. 
                         {
                             "Chest": "Normal" <-- Default Weight is 1
-                        }
+                        },
+                        {
+                            "gold":70, <-- Gold and xp can be combined to one Reward
+                            "xp":20,
+                            "weight":30
                     ]
                 ], 
         "Matchups": [

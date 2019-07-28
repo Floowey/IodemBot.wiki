@@ -21,14 +21,24 @@ In general, please watch out for opening and closing brackets. Square Brackets a
         "Image": "https://cdn.discordapp.com/attachments/497696510688100352/595583507393150997/unknown.png", <this image will show before the battle has started. I just took some screenshots from maps, whatever fits>
         "FlavourText": "The calm town of Vale", <This text will show before the battle has started>
         "IsDefault": true, <Just leave this line away. It's only necessary in Vale and Vault, and in the future for Daila>
-        "Requirement": { <If you want to limit the access to your dungeon, you can do so with either of the following options. You can also just leave the whole "Requirement" section away.>
-            "MinLevel": 30, <Min and Max Level should be obvious>
-            "MaxLevel": 45
-            "Archtype": [ 0 ], <Takes 0 for Warriors or 1 for Mages>
-            "Element": [ 0, 1 ], <Takes 0 for Venus, 1 for Mars, 2 for Jupiter, 3 for Mercury, 4 for no Element>
-            "Class": ["Radiant Miko" ], <Make access limited to specific classes>
-            "ClassSeries": [ "Miko Series" ] <Make access limited to specific Class Series>
-        },        
+        "RewardTables": [ < <-- list of Reward Tables>
+                    [ < <-- opens a Reward Table>
+                        {
+                            "Item": "Excalibur",
+                            "Weight": 1
+                        },
+                        {
+                            "Weight": 999 <--- No Reward, so this loot table has a 0.1% chance for Excalibur
+                        }
+                    ],
+                    [ < <-- second Reward Table, if you want multiple possible rewards. 
+                        {
+                            "Chest": "Normal"
+                        },
+                        {
+                            "Weight": 
+                    ]
+                ], 
         "Matchups": [
             {
                 "EnemyNames": [ "Vermin 1", "Mad Vermin", "Vermin 1" ], <The enemy names of the matchup. All 505 enemies are in the database, but if you want something special, please let me know. Some enemies have multiple versions (especially enemies in the beginning, but also Djinni), so refer to the enemies file for the proper name>

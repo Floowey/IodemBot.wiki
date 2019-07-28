@@ -39,6 +39,7 @@ In general, please watch out for opening and closing brackets. Square Brackets a
                             "gold":70, <-- Gold and xp can be combined to one Reward
                             "xp":20,
                             "weight":30
+                        }
                     ]
                 ], 
         "Matchups": [

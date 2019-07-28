@@ -33,10 +33,8 @@ In general, please watch out for opening and closing brackets. Square Brackets a
                     ],
                     [ < <-- second Reward Table, if you want multiple possible rewards. 
                         {
-                            "Chest": "Normal"
-                        },
-                        {
-                            "Weight": 
+                            "Chest": "Normal" <-- Default Weight is 1
+                        }
                     ]
                 ], 
         "Matchups": [

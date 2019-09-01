@@ -14,3 +14,7 @@ Throw an item as far as possible
 
 ### Forging
 ### Trading
+
+## Little things
+### More inventory sort options
+### Shop notifications

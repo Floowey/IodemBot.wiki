@@ -1,11 +1,10 @@
 # Things upcoming
 
 ## High Priority
-**PvP**
-
+*PvP
 4v4, 1v1, 4v1 Goliath Battles, Tournaments, ...
 
-**Dungeon/Story Mode/Adventure**
+*Dungeon/Story Mode/Adventure
 
 Coming up TBS and after that eventually TLA
 

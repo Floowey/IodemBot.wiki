@@ -13,8 +13,10 @@ Throw an item as far as possible
 ## Low Priority
 
 **Forging**
+
 **Trading**
 
 ## Little things
 **More inventory sort options**
+
 **Shop notifications**

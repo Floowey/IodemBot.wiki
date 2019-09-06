@@ -22,6 +22,8 @@ Throw an item as far as possible
 
 * Trading
 
+* Custom Equipment (see [Sheet](https://docs.google.com/spreadsheets/d/1mlGdfBtKqjuPQONYE3dlpZa4hoQ4dwzWKEorbQZF2eo/edit#gid=0))
+
 ## Little things
 * More inventory sort options
 

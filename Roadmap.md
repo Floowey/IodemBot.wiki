@@ -9,5 +9,4 @@
 
 ## Smaller Roads
 * More inventory sort options
-
 * Shop notifications

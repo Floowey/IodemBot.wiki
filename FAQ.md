@@ -21,6 +21,9 @@ Some item types are limitted to either of these archtypes. For example Axes or S
 ### How do djinn work?
 Djinn differ from the games in that you can only take two at once to battle. You can decide which one to take using `i!djinn take Flint` or two using `i!djinn take Flint, Echo`. You can take any djinn of your current classes element.
 
+### Can you collect all djinn?
+There are 119 Djinn implemented. You can technically get all of them except for Aurora, Eddy, Lull, Kite (due to mechanical limits). However, similarly to items, the djinn pocket unfortunately needs to be limitted to 60, as after that it gets hard for discord to display all of them.
+
 ### How do I enter a dungeon? What are dungeon keys?
 You can view the dungeons you have access to with `i!dungeons` (or `i!dgs`). You can enter any of your available dungeons with `i!dungeon Tutorial` (or `i!dg Tutorial`).
 

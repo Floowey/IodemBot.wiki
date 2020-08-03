@@ -12,23 +12,28 @@
 
 
 ## Changes
-* The whole of Iodems backend was ported from .NET Framework to .NET Core. He's also running in a completely different environment, and should be much more stable.
+### Battles
 * Difficulties from Random battles are now level locked
 * Endless is now level locked to level 50 and story locked. (Either condition unlocks it)
 * Rewards from random battles and endless battles have been slightly reduced, in order to put the focus on the dungeon game mode
 * Djinn can be found in Random and Endless battles
-* All Stats have been increased overall
-* `i!sell` now allows selling of multiple items at once
-* Lot's of new command shortcuts
+### PvP
+* PvP Channels no longer show bias towards channels or position. Speed ties are now completely random.
+* PvP auto turn timer increased from 25 to 60 seconds, join timer increased from 2 to 4 minutes
+### Commands
+* The `i!help` command has been ordered very prettified. Check it out, you might find a lot of new, interesting stuff!
 * `i!colosso` is now `i!train`
-* The `i!help` command has been ordered very prettified. Check it out!
+* `i!sell` now allows selling of multiple items at once
+* `i!repair` command is now `i!item repair`
+* Lot's of new command shortcuts (See i!help or the FAQ)
+### Misc
+* The whole of Iodems backend was ported from .NET Framework to .NET Core. He's also running in a completely different environment, and should be much more stable.
+* All Stats have been increased overall
 * A lot of class unlock and upgrades have been adjusted. No more i!rps grind!
 * Item prices have been slightly tweaked to iron out the inconsistencies from the game
 * Chest drops are now based upon item rarity
 * The daily chest improves its reward over a 5 day cycle, so make sure to claim yours every day!
 * Shop has been nerfed
-* `i!repair` command is now `i!item repair`
 * Twitch functionality (checking GS streams) has been removed.
-* PvP Channels no longer show bias towards channels or position. Speed ties are now completely random.
 * Fixed a lot of bugs
 * Added a lot of bugs

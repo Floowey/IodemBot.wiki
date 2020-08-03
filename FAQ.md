@@ -36,10 +36,12 @@ The current story follows the arc of the first Golden Sun game.
 While we do not have a dedicated music bots, check out these playlists to listen to during your adventure:
 
 
-OCRemix of the Golden Sun Soundtrack on Soundcloud (it's marvellous):
+* OCRemix of the Golden Sun Soundtrack on Soundcloud (it's marvellous):
+
 https://soundcloud.com/ocremix/sets/golden-sun-a-world-reignited
 
-Original Sound Track playlist on youtube:
+* Original Sound Track playlist on YouTube:
+
 https://www.youtube.com/watch?v=rl16-7wZmFY&list=PLCD5E70634946E090
 
 ### What are the various info commands?

@@ -33,8 +33,7 @@ A dungeon key is found in other dungeons and is consumed upon using them in the 
 The current story follows the arc of the first Golden Sun game.
 
 ### I want music while playing, is there any?
-While we do not have a dedicated music bots, check out these playlists to listen to during your adventure:
-
+While we do not have a dedicated music bot, check out these fantastic playlists to listen to during your adventure:
 
 * OCRemix of the Golden Sun Soundtrack on Soundcloud (it's marvellous):
 

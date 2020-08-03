@@ -32,6 +32,7 @@
 * A lot of class unlock and upgrades have been adjusted. No more i!rps grind!
 * Item prices have been slightly tweaked to iron out the inconsistencies from the game
 * Chest drops are now based upon item rarity
+* Items from chests can now be "quick-sold" by replying with "Sell" immediately after
 * The daily chest improves its reward over a 5 day cycle, so make sure to claim yours every day!
 * Shop has been nerfed
 * Twitch functionality (checking GS streams) has been removed.

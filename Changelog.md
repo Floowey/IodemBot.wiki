@@ -2,7 +2,7 @@
 (No way this is complete, but I hope I got the essentials :D)
 ## Additions
 * A whole new game mode was added: **Dungeons**. Experience a complete reimagination of the journey through Weyard; Travel through towns, fight mobs and bosses and find treasure and djinn!
-* At last, **Djinn and Summon**! Collect all the djinn your heart desire, use them in battle and call upon powerful summons
+* At last, **Djinn and Summons**! Collect all the djinn your heart desires, use them in battle and call upon powerful summons!
 * Start a new game using `i!newgame`! This will reset your account, but all your stats will be kept. You will keep your leaderboard place!
 * Multiple endless battles, as well as a "legacy" mode that runs without djinn. The current leaderboard has thus been stashed away and will run separately to a new one. You can start them using `i!endless` and `i!endless legacy`.
 * **Loadouts!** It's been long requested, but you can now fully save loadouts (element, class, gear, djinn) and access them later quickly

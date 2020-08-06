@@ -46,6 +46,10 @@ https://soundcloud.com/ocremix/sets/golden-sun-a-world-reignited
 
 https://www.youtube.com/watch?v=rl16-7wZmFY&list=PLCD5E70634946E090
 
+### Can I use alt accounts?
+
+Yes, you may, but only under the condition that you disclose the fact that it is an alt account and don't join the same battles with your main and alt account.
+
 ### What are the various info commands?
 * Classes: `i!classinfo` (`i!ci`)
 * Moves and psynergies: `i!moveinfo` (`i!psy`)

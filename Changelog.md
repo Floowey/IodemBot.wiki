@@ -2,6 +2,7 @@
 * Path IVs
 
 # Changelog 3.0
+These changes aren't complete. I will update if I missed something big.
 ## Interaction and UI Overhaul 
 * Slash commands have been introduced, allowing for much faster and quicker accessing and managing your game
 * Menus now work with buttons, equipping and changing of class works with Select Menus
@@ -9,6 +10,7 @@
 * The Status menu now shows different battle stats
 
 ## Other changes
+* The backbone of dungeons has been revamped for a lot more options. This will become a lot more noticeable in the Path IV dungeons, but a sneak peak can be found in e.g. Venus Lighthouse. A lot of dungeons might see slight changes and adaptations to exploit these new possibilities.
 * The Christmas Event dungeon has been added, alongside a set of 4 incredibly cute, event exclusive Djinn!
 * Several classes have all their status move lines added, e.g. Impact *and* High Impact
 * Some class moveset changes, like Apprentice line replaced Impact line with Dull Line
@@ -17,6 +19,7 @@
 
 ## BTS changes
 * Upgraded to C#9 and .NET 5
+* Switched to Discord .NET Labs library
 * Some parts have moved to utilizing Dependency Injection
 * Tons of refactors, hopefully that didn't introduce too many bugs
 

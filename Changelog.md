@@ -9,7 +9,7 @@
 * The Status menu now shows different battle stats
 
 ## Other changes
-* The Christmas Event dungeon has been added
+* The Christmas Event dungeon has been added, alongside a set of 4 incredibly cute, event exclusive Djinn!
 * Several classes have all their status move lines added, e.g. Impact *and* High Impact
 * Some class moveset changes, like Apprentice line replaced Impact line with Dull Line
 * Items should break correctly again when used in battle

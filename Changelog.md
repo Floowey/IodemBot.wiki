@@ -4,7 +4,7 @@
 # Changelog 3.0
 These changes aren't complete. I will update if I missed something big.
 ## Interaction and UI Overhaul 
-* Slash commands have been introduced, allowing for much faster and quicker accessing and managing your game
+* Discord's built in Slash commands have been introduced, allowing for much faster and quicker accessing and managing your game
 * Menus now work with buttons, equipping and changing of class works with Select Menus
 * Battles now work with Buttons and Select Menus. This speeds up battles a lot and makes them much snappier
 * The Status menu now shows different battle stats
@@ -16,6 +16,9 @@ These changes aren't complete. I will update if I missed something big.
 * Some class moveset changes, like Apprentice line replaced Impact line with Dull Line
 * Items should break correctly again when used in battle
 * Djinn now use their shiny sprite and nickname in battle
+* Autosell option for specific item qualities. You can find it in the Options menu. The selected item types will automatically be sold if you find them in dungeons and chests.
+* Inventory and battle displays has been made more compact on mobile, now always forcing small emotes
+* Lists with lots of emotes, e.g. Inventory have been optimized. Maybe max inv sizes will be revisited
 
 ## BTS changes
 * Upgraded to C#9 and .NET 5

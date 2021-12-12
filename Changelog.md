@@ -1,3 +1,30 @@
+# Changelog 3.1 (coming)
+* Path IVs
+
+# Changelog 3.0
+## Interaction and UI Overhaul 
+* Slash commands have been introduced, allowing for much faster and quicker accessing and managing your game
+* Menus now work with buttons, equipping and changing of class works with Select Menus
+* Battles now work with Buttons and Select Menus. This speeds up battles a lot and makes them much snappier
+* The Status menu now shows different battle stats
+
+## Other changes
+* The Christmas Event dungeon has been added
+* Several classes have all their status move lines added, e.g. Impact *and* High Impact
+* Some class moveset changes, like Apprentice line replaced Impact line with Dull Line
+* Items should break correctly again when used in battle
+* Djinn now use their shiny sprite and nickname in battle
+
+## BTS changes
+* Upgraded to C#9 and .NET 5
+* Some parts have moved to utilizing Dependency Injection
+* Tons of refactors, hopefully that didn't introduce too many bugs
+
+## Known issues
+* If multiple people try to summon something, they have to do it in order to not interfere with each other
+* Not all info commands are in atm.
+* The loadout menu doesn't allow custom names atm. Eventually when text boxes are added they might, rn you have to use the "i!loadout save" command
+
 # Changelog 2.0
 (No way this is complete, but I hope I got the essentials :D)
 ## Additions
